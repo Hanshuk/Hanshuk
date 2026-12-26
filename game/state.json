@@ -1,0 +1,43 @@
+{
+  "board": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "game_id": 1,
+  "history": [],
+  "last_player": null,
+  "last_result": null,
+  "next_team": "bug",
+  "stats": {
+    "bug_wins": 0,
+    "draws": 0,
+    "fix_wins": 0,
+    "games_completed": 0,
+    "total_moves": 0
+  },
+  "turn": 0,
+  "version": 1
+}
