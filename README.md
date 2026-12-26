@@ -2,16 +2,23 @@
 
 Backend Engineer based in Navi Mumbai, India. I build PHP backends, APIs and integrations — mainly with Symfony, Laravel and CiviCRM — with React and MySQL on the front and data side.
 
-## Experience
+## What I work on
 
-- **Veda Consulting** (2023–2026) — PHP Developer: CiviCRM custom extensions, Mosaic email integration, TestReach integration, payment portal and GDPR-related functionality for UK membership organisations.
-- **Kamani Tubes Ltd** (2026) — Software Developer: websites and backend for the group and subsidiaries (PHP/Laravel, React, Node, WordPress, MySQL).
-- **CostPlus Inc., Philippines** (2026) — IT / Full Stack Systems Engineer: led requirements and QA validation tooling (SHS-Validator, an offline Windows app in Python/PySide6).
-- **Freelance** (2026–present) — full-stack development.
+- Membership and CRM systems: custom extensions, member workflows, payments and GDPR-related functionality
+- Integrations: email platforms, assessment tools, REST APIs, webhooks and payment portals
+- Web platforms: full-stack sites and backends with PHP/Laravel, React, Node, WordPress and MySQL
+- Validation and QA tooling: offline document/data checking, privacy and audit guardrails
+- Testing and reliability: PHPUnit, regression tests and careful bug fixes in existing codebases
 
 ## Open source
 
-Recent contributions include pull requests to Symfony, Statamic, Akaunting, Spatie laravel-data, Livewire, Mautic, CiviCRM and ChurchCRM.
+Merged contributions include:
+
+- [ChurchCRM #14380](https://github.com/ChurchCRM/CRM/pull/14380), [#14382](https://github.com/ChurchCRM/CRM/pull/14382), [#14384](https://github.com/ChurchCRM/CRM/pull/14384)
+- [fissible/verdict #60](https://github.com/fissible/verdict/pull/60)
+- agent-cost-guard #4 (co-authored)
+
+Open pull requests include contributions to [Symfony](https://github.com/symfony/symfony/pull/70260), [Statamic](https://github.com/statamic/cms/pull/16305), [Akaunting](https://github.com/akaunting/akaunting/pull/3484), [Spatie laravel-data](https://github.com/spatie/laravel-data/pull/1260), [Livewire](https://github.com/livewire/livewire/pull/10988), [Mautic](https://github.com/mautic/mautic/pull/18817), [CiviCRM cv](https://github.com/civicrm/cv/pull/308), [CiviCRM recentmenu](https://github.com/civicrm/org.civicrm.recentmenu/pull/31) and ChurchCRM.
 
 ## Personal projects
 
