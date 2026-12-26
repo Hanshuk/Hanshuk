@@ -37,7 +37,6 @@ Working papers on Zenodo via [ORCID 0009-0006-3564-1192](https://orcid.org/0009-
 ## Contact
 
 - LinkedIn: [linkedin.com/in/sathehanshuk](https://www.linkedin.com/in/sathehanshuk)
-- Studio: [technekronos.com](https://technekronos.com)
 
 ---
 
