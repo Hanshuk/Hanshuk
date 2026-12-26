@@ -1,6 +1,6 @@
 {
   "board": [
-    null,
+    "bug",
     null,
     null,
     null,
@@ -27,17 +27,19 @@
     null
   ],
   "game_id": 1,
-  "history": [],
-  "last_player": null,
+  "history": [
+    "Game 1: @Hanshuk played 🐛 Bug at 1A."
+  ],
+  "last_player": "Hanshuk",
   "last_result": null,
-  "next_team": "bug",
+  "next_team": "fix",
   "stats": {
     "bug_wins": 0,
     "draws": 0,
     "fix_wins": 0,
     "games_completed": 0,
-    "total_moves": 0
+    "total_moves": 1
   },
-  "turn": 0,
+  "turn": 1,
   "version": 1
 }
