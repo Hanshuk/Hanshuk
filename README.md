@@ -28,6 +28,7 @@ Honest demos and prototypes, built to explore ideas — not production systems:
 - [laravel-membership-demo](https://github.com/Hanshuk/laravel-membership-demo) — Laravel membership & billing API demo
 - [llm-gateway-demo](https://github.com/Hanshuk/llm-gateway-demo), [rag-hybrid-search-demo](https://github.com/Hanshuk/rag-hybrid-search-demo), [multi-agent-workflow-demo](https://github.com/Hanshuk/multi-agent-workflow-demo) — AI engineering demos
 - [smart-energy-ai](https://github.com/Hanshuk/smart-energy-ai) — simulated home-energy dashboard prototype
+- [hanshuk.github.io](https://github.com/Hanshuk/hanshuk.github.io) — earlier portfolio site (2020), my first public GitHub project
 
 ## Writing
 
